@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    {
+      "name": "partner-ops",
+      "source": "./partner-ops",
+      "description": "Partner and squad related operational workflows"
+    }
+  ]
+}
